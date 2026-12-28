@@ -1,0 +1,1 @@
+import{m as e}from"./index-pR8v6jYu.js";import{t}from"./module-page-4PKhZgUr.js";var n=e();function r(){return(0,n.jsx)(t,{title:`Sistema`,description:`Acesso, arquivos de segurança e versões da expedição.`,tab:`sys`})}export{r as component};

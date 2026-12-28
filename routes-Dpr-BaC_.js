@@ -1,0 +1,1 @@
+import{m as e}from"./index-pR8v6jYu.js";import{t}from"./module-page-4PKhZgUr.js";var n=e();function r(){return(0,n.jsx)(t,{title:`Mapa da ilha`,description:`Conheça o território. Encontre seu caminho.`,tab:`mapa`})}export{r as component};

@@ -1,0 +1,1 @@
+import{m as e}from"./index-pR8v6jYu.js";import{t}from"./module-page-4PKhZgUr.js";var n=e();function r(){return(0,n.jsx)(t,{title:`Ocorrências`,description:`Acompanhe os acontecimentos e as tarefas da expedição.`,tab:`alert`})}export{r as component};
